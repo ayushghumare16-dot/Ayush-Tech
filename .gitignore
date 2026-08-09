@@ -1,0 +1,7 @@
+# Exclude raw source assets — frames are served from the deployed directory
+video_frames_24fps_jpg_quality95.zip
+Screenshot*.png
+
+# OS
+.DS_Store
+Thumbs.db
